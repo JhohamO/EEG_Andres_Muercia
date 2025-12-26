@@ -1,0 +1,15 @@
+# Carpetas de archivos
+Archivos_limpios/*
+Registros GA-STT/*
+
+# Mantener placeholders
+!Archivos_limpios/.gitkeep
+!Registros GA-STT/.gitkeep
+
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env
